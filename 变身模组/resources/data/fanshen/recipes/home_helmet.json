@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:leather_helmet"
+    },
+    {
+      "item": "minecraft:paper"
+    },
+    {
+      "item": "minecraft:string"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "item": "minecraft:leather_helmet",
+    "nbt": "{FanshenHome:1b,Unbreakable:1b,display:{Name:'{\"text\":\"归家 · 兜帽\",\"italic\":false}'}}"
+  }
+}

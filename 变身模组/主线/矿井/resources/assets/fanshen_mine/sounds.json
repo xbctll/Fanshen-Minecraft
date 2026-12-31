@@ -1,0 +1,82 @@
+{
+  "signal": {
+    "sounds": [
+      {
+        "name": "fanshen_mine:signal",
+        "stream": false
+      }
+    ]
+  },
+  "wilds": {
+    "sounds": [
+      {
+        "name": "fanshen_mine:wilds",
+        "stream": true
+      }
+    ]
+  },
+  "hunt": {
+    "sounds": [
+      {
+        "name": "fanshen_mine:hunt",
+        "stream": true
+      }
+    ]
+  },
+  "throne": {
+    "sounds": [
+      {
+        "name": "fanshen_mine:throne",
+        "stream": true
+      }
+    ]
+  },
+  "stamp": {
+    "sounds": [
+      {
+        "name": "fanshen_mine:stamp",
+        "stream": false
+      }
+    ]
+  },
+  "chapter": {
+    "sounds": [
+      {
+        "name": "fanshen_mine:chapter",
+        "stream": false
+      }
+    ]
+  },
+  "twilight": {
+    "sounds": [
+      {
+        "name": "fanshen_mine:twilight",
+        "stream": true
+      }
+    ]
+  },
+  "lantern": {
+    "sounds": [
+      {
+        "name": "fanshen_mine:lantern",
+        "stream": true
+      }
+    ]
+  },
+  "palace": {
+    "sounds": [
+      {
+        "name": "fanshen_mine:palace",
+        "stream": true
+      }
+    ]
+  },
+  "roar": {
+    "sounds": [
+      {
+        "name": "fanshen_mine:roar",
+        "stream": false
+      }
+    ]
+  }
+}

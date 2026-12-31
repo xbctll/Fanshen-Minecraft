@@ -1,0 +1,168 @@
+p1_1|1|伐木人的火塘|树影下的第一夜|没人来接班。帮我放张工作台，做四支火把。|ucrafting_table ctorch*4|bread*2
+p1_2|1|伐木人的火塘|风从石头里来|老矿工说，石壁后头是空的。采三块石头，做把石镐吧。|mstone*3 cstone_pickaxe|coal*2
+p1_3|1|伐木人的火塘|一口慢火|没煤也能生火。做个熔炉，带块木炭来。|cfurnace icharcoal|baked_potato*2
+p1_4|1|伐木人的火塘|烟的方向|看见烟我就知道你到了。放下营火，带一块熟猪排来。|ucampfire icooked_porkchop|hay_block
+p1_5|1|伐木人的火塘|没寄出的信|桌上只剩几张散纸。做一本书，完成「寻找同伴」，让我看看你记了谁。|cbook q3|ink_sac*2
+p1_6|1|伐木人的火塘|分给明天|怕明早没吃的。帮我放个木桶，身上留三块面包。|ubarrel ibread*3|apple*2
+p1_7|1|伐木人的火塘|换班|这班我来守。你到床上歇会儿，带个时钟回来。|ssleep_in_bed iclock|gold_ingot*2
+p1_8|1|雪坡急救|手别抖|跌进冰窟后最难的是上岸。你试过用桶取水，再把水倒出来吗？|ubucket uwater_bucket|ladder*8
+p1_9|1|雪坡急救|滑下来的雪|雪人还差两个雪块。做好以后，手边留四个雪球。|csnow_block*2 isnowball*4|leather*2
+p1_10|1|雪坡急救|脚底有光|上回烤靴子，我把鞋底烤穿了。你带着皮革靴子和营火吗？|ileather_boots icampfire|rabbit_stew
+p1_11|1|雪坡急救|覆雪的脚印|雪地里这串脚印我认得。帮我除掉一只流浪者。|kstray|arrow*8
+p1_12|1|雪坡急救|崖下的木架|用梯子和脚手架给绝壁留一条退路。两样都得放过。|uladder uscaffolding|slime_ball*2
+p1_13|1|雪坡急救|冷水里的客人|我想画鲑鱼。帮我记下它的模样，带桶鲑鱼来。|nsalmon isalmon_bucket|kelp*4
+p1_14|1|雪坡急救|冰面无声|把冰原上的两位猎手记进书里。一个是北极熊，另一个是狐狸。|npolar_bear nfox|sweet_berries*6
+p1_15|1|石哨与哨兵|两块石头|折枝哨不用铁。劳你做一支，换班的时候用得上。|cfanshen_mine:reed_call|cooked_beef*2
+p1_16|1|石哨与哨兵|失车案|三名追兵前后脚赶到。帮我击退他们，取回驿路第一封信《走失的脚夫》。|r0|coal*2
+p1_17|1|石哨与哨兵|留给下一班|换班也得点灯。累计制出五枚铁锭，带一盏普通灯笼来。|ciron_ingot*5 ilantern|paper*4
+p1_18|1|石哨与哨兵|雁回时|归雁刀打好了总得试试。亲手做一把，用上三次。|cfanshen_mine:return_blade ufanshen_mine:return_blade*3|golden_carrot*2
+p1_19|1|石哨与哨兵|灯下的借条|第二封信里的矿灯用的是谁的名字？替我取回《借一盏灯》。|r1|iron_ingot*2
+p1_20|1|石哨与哨兵|一只眼看弦|截信队的流浪者早已搭箭。用盾挡住一次伤害，打倒一只流浪者。|sdamage_blocked_by_shield kstray|shield
+p1_21|1|石哨与哨兵|回村的货单|铸钟的料还缺三颗金粒、两张皮革、三枚铜锭。带齐了给我瞧瞧。|igold_nugget*3 ileather*2 icopper_ingot*3|bell
+p1_22|1|井口之前|留一格空手|井口缺张锻造台，还缺一盏普通灯笼。摆好这两样就成。|usmithing_table ulantern|torch*8
+p1_23|1|井口之前|洞里有弦|洞里那根弦又断了。击败一只蜘蛛，做一把弓。|kspider cbow|arrow*12
+p1_24|1|井口之前|砾石的火星|营火灭了。挖一块沙砾，做个打火石吧。|mgravel cflint_and_steel|charcoal*3
+p1_25|1|井口之前|谁在墙后|墙后敲一下，我这儿响两下。挖一块煤矿石，带回三块粗铜。|mcoal_ore iraw_copper*3|iron_nugget*6
+p1_26|1|井口之前|第一次深潜|深板岩上有道旧凿痕。采一块深板岩，放一支火把。|mdeepslate utorch|glow_berries*3
+p1_27|1|井口之前|红石脉搏|做个指南针。红石粉给我留一份，我拿来画线。|iredstone ccompass|paper*8
+p1_28|1|井口之前|石壁上发光的东西|洞里有黏在岩石上的微光。剪刀你用过吗？带片发光地衣给我看看。|iglow_lichen ushears|bone_meal*3
+p1_29|1|井口之前|矿道的尽头|铁轨铺到一半就没了。放一段铁轨，带一辆矿车来。|urail iminecart|powered_rail*3
+p1_30|1|追猎人的规矩|盾后的眼睛|树林里老有箭射出来。哪位能打倒一只骷髅，带回一根骨头？|kskeleton ibone|flint*3
+p1_31|1|追猎人的规矩|别让它响|击败一只苦力怕，带一份火药来。昨晚那声响把窗纸都震破了。|kcreeper igunpowder|arrow*8
+p1_32|1|追猎人的规矩|尸壳没烧起来|尸壳不惧阳光。你用过石剑，也打倒过一只尸壳吗？|khusk ustone_sword|cooked_mutton*2
+p1_33|1|追猎人的规矩|喉间的毒|矿工的手还在抖。打倒一只洞穴蜘蛛，带一桶奶来。|kcave_spider imilk_bucket|honey_bottle
+p1_34|1|追猎人的规矩|斧头落空以后|那一斧差点把门闩劈断。帮我打倒一个卫道士吧。|kvindicator|emerald*2
+p1_35|1|追猎人的规矩|女巫的空瓶|女巫走到哪儿，哪儿就有碎玻璃。打败她，带回一个玻璃瓶。|kwitch iglass_bottle|glowstone_dust*2
+p1_36|1|追猎人的规矩|养成的坏习惯|幻翼专盯几晚不睡的旅人。打下一只，把幻翼膜带回来。|kphantom iphantom_membrane|golden_carrot*4
+p1_37|1|追猎人的规矩|村口的旗手|村口又来了一队人。击败一个掠夺者，试射一次弩。|kpillager ucrossbow|spectral_arrow*4
+p1_38|1|活着的图鉴|黄昏的声音|拿书靠近牛和羊，按潜行右击。两种都可以不杀。|ncow nsheep|wheat*6
+p1_39|1|活着的图鉴|谁在偷菜|野兔和猪都来过田边。把它俩记进万灵谱，别把脚印画反了。|nrabbit npig|carrot*4
+p1_40|1|活着的图鉴|屋檐下的眼睛|村里一只猫，荒野里一只狼。给它俩在万灵谱里各留一页。|ncat nwolf|cod*3
+p1_41|1|活着的图鉴|纸页会发光|发光鱿鱼画在纸上也会亮吗？替我记下一只。|nglow_squid|glow_ink_sac*2
+p1_42|1|活着的图鉴|别惊动蜂群|蜂箱旁开了朵红花。记下蜜蜂，再带一朵虞美人来。|nbee ipoppy|glass_bottle*3
+p1_43|1|活着的图鉴|树梢来客|人家都画乌鸦，我偏想看看鸡。两种都记下来吧。|nalexsmobs:crow nchicken|pumpkin_seeds*3
+p1_44|1|活着的图鉴|两栖客|我还没见过蝌蚪长腿。记下青蛙，带一桶蝌蚪来。|nfrog itadpole_bucket|slime_ball*3
+p1_45|1|活着的图鉴|远足的朋友|把马和驴都记进万灵谱吧。我老是把它俩的蹄印认反。|nhorse ndonkey|golden_carrot*2
+p1_46|1|山野厨房|先煮汤|今晚尝一碗蘑菇煲吧。我没敢多搁盐。|umushroom_stew|bowl*4
+p1_47|1|山野厨房|南瓜收成|亲手做个南瓜派，自己也尝一份。忙了半天，别光顾着招呼客人。|cpumpkin_pie upumpkin_pie|sugar*3
+p1_48|1|山野厨房|河岸的第一条鱼|今天鱼上钩了吗？钓上一条鱼，身上另带一份熟鳕鱼。|sfish_caught icooked_cod|string*3
+p1_49|1|山野厨房|熟练的手|带回面包和甜浆果。吃过两种食物的人，才知道远行该带什么。|ibread isweet_berries lmenu*2|honey_bottle
+p1_50|1|山野厨房|蜂农的早饭|喝一瓶蜂蜜，身上带着营火。两块蜜脾给你留着。|uhoney_bottle icampfire|honeycomb*2
+p1_51|1|山野厨房|莓丛旁的晚餐|亲自尝过牛排和烤马铃薯。有炭火就能把一顿冷饭热起来。|ucooked_beef ubaked_potato|pumpkin_pie*2
+p1_52|1|山野厨房|暖胃的一锅|炖兔肉最怕人催。帮我做一碗兔肉煲。|crabbit_stew|golden_apple
+p1_53|1|山野厨房|不一样的桌子|完成「五味之旅」，再放一块蛋糕吧。客人来了，谁都能分上一块。|q7 ucake|milk_bucket
+p1_54|1|田埂与渡口|借一块地|田埂那边还有块空地。做把石锄，拿它锄一次地。|cstone_hoe ustone_hoe|wheat_seeds*4
+p1_55|1|田埂与渡口|丰收的颜色|带齐甜菜根、马铃薯和胡萝卜。记得留种。|ibeetroot ipotato icarrot|bone_meal*5
+p1_56|1|田埂与渡口|空地上的风车|干草块和砂轮都摆好了？我正好坐下磨刀。|uhay_block ugrindstone|wheat*8
+p1_57|1|田埂与渡口|顺流而下|顺流也好，逆流也好。乘船一共走满一百格，我就给你记上。|sboat_one_cm*10000|lead
+p1_58|1|田埂与渡口|试着撒网|我想画张湿地水图。钓一条鱼，带回睡莲和墨囊。|sfish_caught ilily_pad iink_sac|map
+p1_59|1|田埂与渡口|冒泡的沙滩|海草和海带我总叫反。各带一份回来让我认认。|iseagrass ikelp|dried_kelp*5
+p1_60|1|田埂与渡口|旧河床|旧河床底下有黏土。挖一块，再做个花盆吧。|mclay cflower_pot|blue_orchid
+p1_61|1|旧城访客|走街串巷|我记得他的脸，想不起名字。把村民记进万灵谱，和村民说句话。|nvillager stalked_to_villager|emerald
+p1_62|1|旧城访客|手腕上的秤|和村民完成一次交易，在离开前带一枚绿宝石。|straded_with_villager iemerald|book*2
+p1_63|1|旧城访客|守夜的铁人|观察铁傀儡，不必伤害它。它比墙上的裂纹看起来更老。|niron_golem|iron_ingot
+p1_64|1|旧城访客|远行商队|等流浪商人停下来，记下商人和他的羊驼。|nwandering_trader ntrader_llama|lead
+p1_65|1|旧城访客|村子的边界|村里还没人画过这条河。做一张空地图，带一张展开的地图来。|cmap ifilled_map|compass
+p1_66|1|旧城访客|有些书不能丢|给图书管理员放一张讲台，自己做一本书与笔。|ulectern cwritable_book|experience_bottle*2
+p1_67|1|旧城访客|夜里的钟|替我敲一声村钟吧。让河对岸也听个响。|sbell_ring|lantern
+p1_68|1|匠人的箱子|铆钉的声音|镐头都磨平了。做把铁镐，身上留一块粗金。|ciron_pickaxe iraw_gold|iron_ingot
+p1_69|1|匠人的箱子|修补|这砂轮转起来还响吗？替我用一回。|sinteract_with_grindstone|experience_bottle
+p1_70|1|匠人的箱子|石匠的刃|墙角那块砖缺了口。用过切石机，带一块錾制石砖来。|sinteract_with_stonecutter ichiseled_stone_bricks|stone_bricks*8
+p1_71|1|匠人的箱子|防火门|放好铁门。两个石头按钮留在身上，我想看看大小。|uiron_door istone_button*2|redstone*3
+p1_72|1|匠人的箱子|会回信的箱子|工棚里还缺几样东西。把漏斗、箱子和熔炉都放下来吧。|uhopper uchest ufurnace|iron_ingot*2
+p1_73|1|匠人的箱子|小心弩弦|做把弩，试射一回。让我听听弦响。|ccrossbow ucrossbow|firework_rocket*3
+p1_74|1|匠人的箱子|黑暗里的眼睛|做个望远镜，拿起来看看。山崖那边的黑影到底是塔，还是半截树？|cspyglass uspyglass|amethyst_shard*2
+p1_75|1|匠人的箱子|修好旧砧|旧砧敲起来跟新砧一个声儿。你用一回铁砧就知道了。|sinteract_with_anvil|experience_bottle*3
+p1_76|1|冒险家的口袋|行囊前的绳结|行囊的底又磨穿了。带三张皮革和三根线来。|ileather*3 istring*3|rabbit_hide*3
+p1_77|1|冒险家的口袋|水手的结|缝一条拴绳，再带一枚铁锭修栏门。把动物带回去比杀了它更费心。|clead iiron_ingot|name_tag
+p1_78|1|冒险家的口袋|最后的火种|夜里还得赶路。打火石、水桶和一块牛排，你都带齐了吗？|iflint_and_steel iwater_bucket icooked_beef|torch*8
+p1_79|1|冒险家的口袋|背包里的地图|我想对一对方向。指南针和展开的地图要一起带来。|icompass ifilled_map|paper*6
+p1_80|1|冒险家的口袋|留给坠落的余地|帮我放一块黏液块吧。上回那小子摔下去，吓得我腿都软了。|uslime_block|feather*4
+p1_81|1|冒险家的口袋|记下回家的门|我有几样东西舍不得丢。帮我放个末影箱吧。|uender_chest|ender_pearl
+p1_82|1|冒险家的口袋|带一件遗物走|拿到研究台，看看第一件遗物能练出什么能力。|irelics:researching_table|experience_bottle*4
+p1_83|1|渡鸦的线索|先借一支笔|我想抄一页图鉴。记下溺尸，另带一本书与笔。|iwritable_book ndrowned|paper*3
+p1_84|1|渡鸦的线索|火下的石英|屋檐还在滴水。带一根避雷针和一块紫水晶碎片来，我想看看那道亮光的颜色。|ilightning_rod iamethyst_shard|copper_ingot*2
+p1_85|1|渡鸦的线索|蜘蛛留下的信|洞穴蜘蛛守着旧路。帮我除掉一只，做个发酵蛛眼。|kcave_spider cfermented_spider_eye|glowstone_dust
+p1_86|1|渡鸦的线索|渡口夜巡|渡口夜里不太平。击败一只溺尸，带一只鹦鹉螺壳回来。|kdrowned inautilus_shell|prismarine_crystals*3
+p1_87|1|渡鸦的线索|一壶旧墨|图上缺了一片林子。用一次剪刀，带上云杉树苗和墨囊。|ushears iink_sac ispruce_sapling|paper*6
+p1_88|1|渡鸦的线索|两道水痕|池边有两道水痕。倒过两次水，还得带着两只空桶。|uwater_bucket*2 ibucket*2|glowstone_dust
+p1_89|1|渡鸦的线索|墙外有花|我就认得这两种花。带一朵虞美人、一朵蒲公英和一份骨粉来。|ipoppy idandelion ibone_meal|oak_sapling*4
+p1_90|1|归家桌上的空位|大门口的脚垫|地毯上都是碎叶子。铺一块白色地毯，用一次剪刀。|uwhite_carpet ushears|blue_dye*2
+p1_91|1|归家桌上的空位|风吹不灭|一盏灯笼放在门口，一只花盆放在窗下。|ulantern uflower_pot|cornflower
+p1_92|1|归家桌上的空位|迟到的午饭|做一碗甜菜汤，身上再留一块面包。|cbeetroot_soup ibread|cookie*4
+p1_93|1|归家桌上的空位|等一个下雨天|带着玻璃瓶，亲手把水倒进炼药锅。|sfill_cauldron iglass_bottle|glass_bottle*3
+p1_94|1|归家桌上的空位|沿途的回音|我好久没听过那支曲子了。在唱片机里放张唱片吧。|splay_record|amethyst_shard*3
+p1_95|1|归家桌上的空位|挂在墙上的路|做一个物品展示框，带一张展开的地图来。把去过的地方留在家里。|citem_frame ifilled_map|glow_item_frame
+p1_96|1|归家桌上的空位|烟囱下的约定|放个书架，给绯雪留出半边。你也该到床上歇一歇了。|ssleep_in_bed ubookshelf|name_tag
+p2_1|2|刃口的距离|把手松开|「正面交锋」这门练过了？还得用盾实打实地挡下一击。|q6 sdamage_blocked_by_shield|golden_carrot*3
+p2_2|2|刃口的距离|长兵留步|三叉戟用够八次了吗？还得打倒一只蜘蛛。|utrident*8 kspider|prismarine_shard*3
+p2_3|2|刃口的距离|快刀换长柄|归雁刀和三叉戟，哪件更顺手？两样都试过再来。|ufanshen_mine:return_blade utrident|iron_ingot*2
+p2_4|2|刃口的距离|站在盾背后|弓和石剑各用一次，盾也得挡住一击。我来给你记。|ubow ustone_sword sdamage_blocked_by_shield|arrow*16
+p2_5|2|炊火与法术|树枝也能杀敌|木棍也能施法。选法师，成功施法八次，完成「元素入门」。|q8|amethyst_shard*2
+p2_6|2|炊火与法术|留一枚水晶|施法成功十五次，带一枚紫水晶碎片来。碎片你自己留着。|iamethyst_shard lcasts*15|lapis_lazuli*5
+p2_7|2|炊火与法术|烫手山芋|烈焰棒烫不烫手？带一根来。施法成功的次数也要满三十。|iblaze_rod lcasts*30|magma_cream*2
+p2_8|2|炊火与法术|点心师的武器|厨子最怕人说都好吃。你尝过六种不同的食物，再来评评理。|lmenu*6|golden_carrot*3
+p2_9|2|炊火与法术|舌尖上的海|干海带、熟鳕鱼和熟鲑鱼的口感各不相同。三样都亲口尝过才算。|udried_kelp ucooked_cod ucooked_salmon|tropical_fish_bucket
+p2_10|2|借别人的眼|听见脉搏|换了模样还得会出招。化形后发动五次战技，人形借技不算。|q9|experience_bottle*3
+p2_11|2|借别人的眼|夜行衣|夜里那几双眼睛，我可忘不了。把蜘蛛和骷髅的形态都收录下来。|tspider tskeleton|glow_berries*5
+p2_12|2|借别人的眼|不伤牛羊|用信物换到牛羊两种形态。已经靠狩猎取得的形态也算。|tcow tsheep|wheat*8
+p2_13|2|借别人的眼|落差|鸡落地轻，兔子起跳快。这两种形态你都收录了吗？|tchicken trabbit|feather*6
+p2_14|2|借别人的眼|毒与解药|一个躲在矿洞里，一个守着蜂巢。收录洞穴蜘蛛和蜜蜂的形态吧。|tcave_spider tbee|honey_bottle
+p3_1|3|旧账本|头一趟的代价|矿监倒了，裂隙蛛也清完了？带块粗铁来，我看看成色。|q14 iraw_iron|coal*4
+p3_2|3|旧账本|矿心花在哪|带过一件有锻造印记的装备就算。账上记着呢，不用再拿来。|q15|iron_ingot*2
+p3_3|3|旧账本|一盏灯两个人|「护符入匣」这笔账得算全。两趟深掘，两种矿井护符，还有一枚河西章印。|q17|glowstone_dust*2
+p3_4|3|旧账本|最后一根绳|第二采场的支洞里有个吊笼。撑住吊笼后，右击老六，听他亲口应声。|lsaved|golden_apple
+p3_5|3|旧账本|跌下去之前|归风苇结，我只见过画样。带一个来给我认认吧。|ifanshen_worn:reed|feather*8
+p3_6|3|旧账本|钟摆的缺口|账本上画的钟摆缺了个角。把血偿钟摆带来，咱们比一比。|ifanshen_chain:pendulum|cooked_beef*4
+p3_7|3|旧账本|第三封信|我得把两张名册对一对。帮我取回驿路第三封信《谁在敲钟》。|r2|paper*4
+p4_1|4|在水面读地图|冰原没有花|冰原上哪来那么多花？用一次剪刀，倒两回水，走进暮色森林。|q18 uwater_bucket*2 ushears|paper*4
+p4_2|4|在水面读地图|夜里的果子|暮色洞顶的藤蔓结着发光的果子。带一串火炬浆果回来吧。|itwilightforest:torchberries|glowstone_dust*2
+p4_3|4|在水面读地图|渡鸦抬头时|画地图的笔秃了。带根渡鸦羽毛来吧。「不惊林鸟」的报酬正合适。|itwilightforest:raven_feather|paper*8
+p4_4|4|在水面读地图|不惊林鸟|我捡到一根渡鸦羽毛。记下八种生物，完成「护符入匣」，这根羽毛就送你。|q19 q17|twilightforest:raven_feather
+p4_5|4|在水面读地图|掌心里的星|纸我有。还缺个魔法地图核心，你能做一个吗？|ctwilightforest:magic_map_focus|paper*8
+p4_6|4|在水面读地图|灯下的图案|我对着空地图找了半天。带一张展开的魔法地图来，咱们再看。|itwilightforest:filled_magic_map|twilightforest:charm_of_life_1
+p4_7|4|塔影两侧|庭院缺口|庭院的墙怎么缺了这么大一块？打败娜迦，带一片娜迦鳞片回来。|q20 itwilightforest:naga_scale|iron_ingot*4
+p4_8|4|塔影两侧|立在墙头|我有个探险家指南针。打赢娜迦，带上它的奖杯，指南针就归你了。|q20 itwilightforest:naga_trophy|explorerscompass:explorerscompass
+p4_9|4|塔影两侧|映在镜里的脸|塔里那么多张一样的脸。打倒巫妖本体，带回巫妖奖杯，我才放心。|q22 itwilightforest:lich_trophy|ender_pearl*2
+p4_10|4|塔影两侧|沼泽的厨房|迷宫底下那口锅，又叫米诺菇占了。帮我打败它。|ktwilightforest:minoshroom|bowl*3
+p4_11|4|塔影两侧|冻住的脚印|雪怪首领踩出的脚印比我的盾还大。谁能打倒它？|ktwilightforest:alpha_yeti|packed_ice*4
+p4_12|4|塔影两侧|黑塔之前|带回幻影骑士的奖杯。黑森林深处的塔还在等你。|itwilightforest:knight_phantom_trophy|twilightforest:knightmetal_ingot*2
+p4_13|4|塔影两侧|塔窗下的信|劳你跑一趟驿路，帮我取回第四封信《塔上的来信》。|r3|obsidian*2
+p5_1|5|灰烬尽头|石框要多大|下界门有大有小。去过下界，带着打火石来就行。|q24 iflint_and_steel|gold_ingot*3
+p5_2|5|灰烬尽头|集市的规矩|这趟去集市，金靴子一双，金锭四枚。你带齐了吗？|igolden_boots igold_ingot*4|spectral_arrow*8
+p5_3|5|灰烬尽头|反弹的火球|恶魂哭起来，隔着石墙都听得见。击败一只恶魂，带回一滴恶魂之泪。|kghast ighast_tear|glass*7
+p5_4|5|灰烬尽头|岩浆会走路|岩浆上那个长腿家伙叫炽足兽。记下它，带一朵诡异菌回来。|nstrider iwarped_fungus|magma_cream*2
+p5_5|5|灰烬尽头|红林里的虫|那根针似的东西，真是蚊子嘴？带一根绯红蚊子口器给我瞧瞧。|ialexsmobs:mosquito_proboscis|alexsmobs:maggot
+p5_6|5|灰烬尽头|抗火的配方|酿造台放好了吗？下界疣和岩浆膏也各带一份来。|ubrewing_stand inether_wart imagma_cream|blaze_powder*2
+p5_7|5|灰烬尽头|把堡垒封上|要塞里有两道影子，一黑一亮。帮我打倒一只烈焰人和一只凋灵骷髅。|kblaze kwither_skeleton|golden_apple
+p5_8|5|灰烬尽头|三条路一条命|替我取回驿路第五封信《灰烬里的路》。还得完成「炉火通明」，拿到下界章印。|r4 q29|netherite_scrap
+p6_1|6|八方异动|砂上来客|我得弄清沙底下是谁在走动。带上沙漠之眼，打倒一只骸龙。|icataclysm:desert_eye kcataclysm:koboleton|gold_ingot*5
+p6_2|6|八方异动|风暴前夜|出海的日子快到了。风暴之眼和海龟壳，你都带了吗？|icataclysm:storm_eye iturtle_helmet|prismarine_crystals*8
+p6_3|6|八方异动|水下的祭品|深渊祭品很珍贵。准备好祭品和深渊之眼再远航。|icataclysm:abyss_eye icataclysm:abyssal_sacrifice|golden_apple*2
+p6_4|6|八方异动|火祭坛|旧祭坛边有这种灰。帮我带回一份炽燃余烬。|icataclysm:burning_ashes|blaze_rod*2
+p6_5|6|八方异动|失控的工厂|工厂里还有东西在巡逻。清掉观测者和徘徊者，咱们才好搬仪器。|kcataclysm:the_watcher kcataclysm:the_prowler|redstone*16
+p6_6|6|八方异动|冻在门里的人|监牢里还有人敲门。帮我打倒一只再行魂尸和一只精英魂尸。|kcataclysm:draugr kcataclysm:elite_draugr|golden_carrot*5
+p6_7|6|八方异动|八眼之争|「三方战绩」得有灾变章印，还得打赢三种灾变首领。同一个只记一次。|q35|ender_pearl*3
+p7_1|7|诸界来客|修补船帆|我给跑完两轮追猎的人留了补帆的料子。还得完成「各有所得」。|q40 q36|phantom_membrane*2
+p7_2|7|诸界来客|收拢队伍|人都到齐了吗？完成「战前集结」，这三枚末影珍珠就给你。|q41|ender_pearl*3
+p7_3|7|诸界来客|最后的星图|第六封信叫《缺了一颗星》。替我从驿路取回来吧。|r5|blaze_powder*4
+p7_4|7|诸界来客|重访者|「收集成套」和「重访故地」，两笔账我得一起核对。|q38 q37|experience_bottle*6
+p8_1|8|没有太阳的岛|把门打开以后|进了末地，替我清点一下行囊。弓一把，箭三十二支。|q43 ibow iarrow*32|golden_apple
+p8_2|8|没有太阳的岛|外岛标记|潜影贝的壳能做箱子？打败一只潜影贝，带个潜影盒给我看看。|kshulker ishulker_box|ender_chest
+p8_3|8|没有太阳的岛|林立的高塔|塔顶的风又起来了。带上一副鞘翅和八枚烟花火箭。|ielytra ifirework_rocket*8|firework_rocket*16
+p8_4|8|没有太阳的岛|城堡里的拳头|外岛那座废弃堡垒里，末影守卫还在。帮我打败它。|q46|ender_pearl*4
+p8_5|8|没有太阳的岛|龙息入瓶|龙息装进瓶里，能留多久？打败末影龙，带两瓶龙息回来。|idragon_breath*2 q45|ghast_tear
+p9_1|9|打回旧日|再铸四晶|四枚末地水晶能让龙再回来。再次击败末影龙，完成「重燃龙息」。|q48|dragon_breath*4
+p9_2|9|打回旧日|四种答案|你已经学过几门了？四种流派的训练都得完成。|q52|experience_bottle*12
+p9_3|9|打回旧日|井下的空位|匣子里有八个空位。收录八种矿井护符，我送你一枚不熄的信火。|q50|fanshen_mine:letter_ember
+p9_4|9|打回旧日|旅人回头|我想知道你能变成多少种模样。解锁四十五种形态，光观察不算。|q51|golden_apple*3
+p10_1|10|虚空的针脚|瓶子里的虫|这东西一动，我差点把瓶子摔了。帮我做一只绯红孑孓。|calexsmobs:mosquito_larva|chorus_fruit*4
+p10_2|10|虚空的针脚|喂饱衣壳|衣壳体里窸窸窣窣的。带只神秘蠕虫给我瞧瞧。|ialexsmobs:mysterious_worm|chorus_fruit*8
+p10_3|10|虚空的针脚|给它一个选择|你打算喂它吗？带着神秘蠕虫和十二枚紫颂果来，我只看一眼。|ialexsmobs:mysterious_worm ichorus_fruit*12|crying_obsidian
+p10_4|10|虚空的针脚|指尖的环印|那条虚空蠕虫还认得你吗？和它结盟，取得百炼章印，完成「星海结盟」。|q55|amethyst_shard*3
+p10_5|10|虚空的针脚|独行者的代价|完成「夺取裂界」。要有百炼章印，还得击败虚空蠕虫本体。分裂体不算。|q54|ender_pearl*3
+p10_6|10|虚空的针脚|不要站在光里|他手里那颗星有多大？在同一场战斗里点亮至少三枚星印，击败龙皇。|q59|nether_star
+p11_1|11|万界留名|残影的价钱|你学会「万影归刃」了？等远征图上记了这一笔，我就信。|q63|enchanted_golden_apple
+p11_2|11|万界留名|一条路没能写完的信|一封信说不完两条路的事。用肢体掠夺和肉身成圣各击败一次龙皇。|q64|totem_of_undying
+p11_3|11|万界留名|归来仍是凡人|脚夫还有封信没送到。替我去驿路取回第八封《落款》。|r7|beacon
+p11_4|11|万界留名|留下你的名字|等你完成「万界之巅」，这张命名牌就归你。想好写什么了？|q65|name_tag

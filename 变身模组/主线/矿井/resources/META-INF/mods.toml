@@ -1,0 +1,14 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="All Rights Reserved"
+[[mods]]
+modId="fanshen_mine"
+version="0.1.0"
+displayName="凡躯登神 · 井下第六人"
+description="矿井救援与三境近战"
+[[dependencies.fanshen_mine]]
+modId="fanshen_road"
+mandatory=true
+versionRange="[0.1,)"
+ordering="AFTER"
+side="BOTH"

@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="All Rights Reserved"
+[[mods]]
+modId="fanshen_atlas"
+version="0.1.0"
+displayName="凡躯登神 · 八方行记"
+description="冒险手记、寻路配方与讨伐进度"
+[[dependencies.fanshen_atlas]]
+modId="fanshen_road"
+mandatory=true
+versionRange="[0.1,)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.fanshen_atlas]]
+modId="cataclysm"
+mandatory=true
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"

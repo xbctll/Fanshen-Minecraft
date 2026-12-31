@@ -1,0 +1,14 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="All Rights Reserved"
+[[mods]]
+modId="fanshen"
+version="0.7.0"
+displayName="凡躯登神 · 万物化身"
+description="按 G 管理形态、属性与移植，按 J 阅读村庄委托。"
+[[dependencies.fanshen]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"

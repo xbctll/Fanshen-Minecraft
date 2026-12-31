@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:leather_chestplate"
+    },
+    {
+      "item": "minecraft:paper"
+    },
+    {
+      "item": "minecraft:string"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "item": "minecraft:leather_chestplate",
+    "nbt": "{FanshenHome:1b,Unbreakable:1b,display:{Name:'{\"text\":\"归家 · 护衣\",\"italic\":false}'}}"
+  }
+}

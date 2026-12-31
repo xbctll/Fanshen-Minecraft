@@ -1,0 +1,7 @@
+{
+  "size": 10,
+  "validators": [
+    "curios:tag"
+  ],
+  "operation": "SET"
+}

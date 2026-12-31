@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="All Rights Reserved"
+[[mods]]
+modId="fanshen_chain"
+version="0.1.0"
+displayName="凡躯登神 · 猎印"
+description="在战斗中衔接格挡、追击与反击"
+[[dependencies.fanshen_chain]]
+modId="curios"
+mandatory=true
+versionRange="[5.14.1,6)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.fanshen_chain]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"

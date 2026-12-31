@@ -1,0 +1,84 @@
+{
+  "type": "minecraft:overworld",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "minecraft:amplified",
+    "biome_source": {
+      "type": "minecraft:multi_noise",
+      "biomes": [
+        {
+          "biome": "minecraft:river",
+          "parameters": {
+            "temperature": 0,
+            "humidity": 0,
+            "continentalness": -0.52,
+            "erosion": 0,
+            "depth": 0,
+            "weirdness": -0.3,
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:wooded_badlands",
+          "parameters": {
+            "temperature": 0,
+            "humidity": 0,
+            "continentalness": -0.21,
+            "erosion": 0,
+            "depth": 0,
+            "weirdness": -0.18,
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:desert",
+          "parameters": {
+            "temperature": 0,
+            "humidity": 0,
+            "continentalness": -0.12,
+            "erosion": 0,
+            "depth": 0,
+            "weirdness": -0.059999999999999984,
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:badlands",
+          "parameters": {
+            "temperature": 0,
+            "humidity": 0,
+            "continentalness": 0.09,
+            "erosion": 0,
+            "depth": 0,
+            "weirdness": 0.059999999999999984,
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": 0,
+            "humidity": 0,
+            "continentalness": 0.34,
+            "erosion": 0,
+            "depth": 0,
+            "weirdness": 0.18000000000000002,
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:dripstone_caves",
+          "parameters": {
+            "temperature": 0,
+            "humidity": 0,
+            "continentalness": 0,
+            "erosion": 0,
+            "depth": 1,
+            "weirdness": 0.3,
+            "offset": 0
+          }
+        }
+      ]
+    }
+  }
+}

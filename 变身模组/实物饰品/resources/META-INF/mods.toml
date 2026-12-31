@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="All Rights Reserved"
+[[mods]]
+modId="fanshen_worn"
+version="0.2.0"
+displayName="凡躯登神 · 同契"
+description="佩戴来自不同世界的饰品以触发独特联动。"
+[[dependencies.fanshen_worn]]
+modId="curios"
+mandatory=true
+versionRange="[5.14.1,6)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.fanshen_worn]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"

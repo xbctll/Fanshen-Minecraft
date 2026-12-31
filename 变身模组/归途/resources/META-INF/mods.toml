@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="All Rights Reserved"
+[[mods]]
+modId="fanshen_road"
+version="0.1.0"
+displayName="凡躯登神 · 暮色归途"
+description="从村口到暮色高塔，再回到家中"
+[[dependencies.fanshen_road]]
+modId="twilightforest"
+mandatory=true
+versionRange="[4.3.2508,4.4)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.fanshen_road]]
+modId="fanshen"
+mandatory=true
+versionRange="[0.7,)"
+ordering="AFTER"
+side="BOTH"
